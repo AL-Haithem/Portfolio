@@ -44,7 +44,8 @@ export default function Skills() {
 
         <div className="phase-selector reveal reveal-d1" role="tablist" aria-label="Skill phases">
           {phases.map(p => {
-            const count = skillsData[p.id].categories.reduce((acc, cat) => acc + cat.items.length, 0)
+            const visibleCategories = skillsData[p.id].categories.filter(cat => cat.items?.length)
+            const count = visibleCategories.reduce((acc, cat) => acc + cat.items.length, 0)
             return (
               <button
                 key={p.id}
@@ -79,11 +80,11 @@ export default function Skills() {
               <div className={`phase-heading ${p.color}`}>
                 <span className="phase-heading-icon">{p.icon}</span>
                 {p.panelTitle}
-                <span className="phase-count">{skillsData[p.id].categories.reduce((acc, cat) => acc + cat.items.length, 0)} Items</span>
+                <span className="phase-count">{skillsData[p.id].categories.reduce((acc, cat) => acc + (cat.items?.length || 0), 0)} Items</span>
               </div>
               <div className="categories-grid">
-                {skillsData[p.id].categories.map((cat, i) => (
-                  <div key={i} className="category-card animate-in" style={{ animationDelay: `${i * 100}ms` }}>
+                {skillsData[p.id].categories.filter(cat => cat.items?.length).map((cat, i) => (
+                  <div key={cat.name} className="category-card animate-in" style={{ animationDelay: `${i * 100}ms` }}>
                     <h4 className="cat-name">{cat.name}</h4>
                     <div className="tag-list">
                       {cat.items.map((item, j) => (
