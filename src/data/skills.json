@@ -169,8 +169,7 @@
         "items": [
           "Load Balancer",
           "Reverse Proxy",
-          "Forward Proxy",
-          "CDN"
+          "Forward Proxy"
         ]
       },
       {
@@ -190,9 +189,11 @@
       {
         "name": "Languages & Technologies",
         "items": [
+          "Rust",
           "Go",
           "PHP",
-          "Java"
+          "Java",
+          "Flutter"
         ]
       },
       {
