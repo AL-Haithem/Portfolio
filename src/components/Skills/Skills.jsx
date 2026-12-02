@@ -7,27 +7,27 @@ export default function Skills() {
   const [activePhase, setActivePhase] = useState('known')
 
   const phases = [
-    { 
-      id: 'known', 
-      title: 'Experienced With', 
-      desc: 'Technologies I have solid hands-on experience with.', 
-      color: 'green', 
+    {
+      id: 'known',
+      title: 'Experienced With',
+      desc: 'Technologies I have solid hands-on experience with.',
+      color: 'green',
       icon: '🟢',
       panelTitle: 'Technologies I have solid hands-on experience with'
     },
-    { 
-      id: 'learning', 
-      title: 'Current Focus', 
-      desc: 'What I am actively learning and applying right now.', 
-      color: 'yellow', 
+    {
+      id: 'learning',
+      title: 'Current Focus',
+      desc: 'What I am actively learning and applying right now.',
+      color: 'yellow',
       icon: '🟡',
       panelTitle: 'What I am actively learning and applying right now'
     },
-    { 
-      id: 'future', 
-      title: 'Future Goals', 
-      desc: 'Next steps planned on my engineering roadmap.', 
-      color: 'red', 
+    {
+      id: 'future',
+      title: 'Future Goals',
+      desc: 'Next steps planned on my engineering roadmap.',
+      color: 'red',
       icon: '🔴',
       panelTitle: 'Technologies planned on my engineering roadmap'
     }
