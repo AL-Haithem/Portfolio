@@ -252,6 +252,48 @@ button {
   align-items: center;
 }
 
+@media (max-width: 900px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-socials {
+    display: none;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: var(--nav-h);
+    left: 12px;
+    right: 12px;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px;
+    border: 1px solid var(--border-2);
+    border-radius: var(--radius-xl);
+    background: rgba(10, 13, 20, 0.97);
+    backdrop-filter: blur(16px);
+    box-shadow: var(--shadow);
+    display: none;
+    z-index: 49;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 11px 14px;
+    font-size: 0.93rem;
+  }
+
+  .hero-inner {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 40px;
+  }
+}
+
 .hero-badge {
   display: inline-flex;
   align-items: center;
@@ -475,7 +517,7 @@ button {
   border: 1px solid var(--border-2);
   border-radius: var(--radius-lg);
   width: 100%;
-  min-width: 320px;
+  min-width: 0;
   max-width: 500px;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
   overflow: hidden;
@@ -527,6 +569,7 @@ button {
   line-height: 1.5;
   min-height: 200px;
   white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .tw-cursor {
@@ -1027,7 +1070,7 @@ button {
 /* ── Works / sd2 ──────────────────────────── */
 .sd2-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
   gap: 24px;
   margin-top: 40px;
 }
@@ -1223,7 +1266,7 @@ button {
 
 .social-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 24px;
   margin-top: 48px;
   position: relative;
