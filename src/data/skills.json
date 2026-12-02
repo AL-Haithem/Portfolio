@@ -5,39 +5,122 @@
     "categories": [
       {
         "name": "Languages & Technologies",
-        "items": ["JavaScript", "Python", "Luau", "CSS", "HTML", "Node.js", "Express", "React", "Vite", "React Router", "Axios", "react-map-gl", "MapLibreGL", "PMTiles", "GeoJSON", "ArcGis", "SlickPay"]
+        "items": [
+          "JavaScript",
+          "Python",
+          "Luau",
+          "CSS",
+          "HTML",
+          "Node.js",
+          "Express",
+          "React",
+          "Vite",
+          "Electron",
+          "React Router",
+          "Axios",
+          "react-map-gl",
+          "MapLibreGL",
+          "PMTiles",
+          "GeoJSON",
+          "ArcGis",
+          "SlickPay"
+        ]
       },
       {
         "name": "Application Development",
-        "items": ["Middlewares", "Validation", "Error Handling"]
+        "items": [
+          "Middlewares",
+          "Validation",
+          "Error Handling"
+        ]
       },
       {
         "name": "API Development",
-        "items": ["REST API", "WebSockets", "SSE", "Long Polling", "RESTful Design", "Pagination", "Filtering", "Sorting", "Search", "Idempotency", "Payment Gateway Integration", "Webhook Integration"]
+        "items": [
+          "REST API",
+          "WebSockets",
+          "SSE",
+          "Long Polling",
+          "RESTful Design",
+          "Pagination",
+          "Filtering",
+          "Sorting",
+          "Search",
+          "Idempotency",
+          "Payment Gateway Integration",
+          "Webhook Integration"
+        ]
       },
       {
         "name": "Databases",
-        "items": ["MongoDB"]
+        "items": [
+          "MongoDB"
+        ]
       },
       {
         "name": "Authentication & Authorization",
-        "items": ["Session Authentication", "OAuth 2.0", "JWT", "API Keys", "RBAC", "Permissions"]
+        "items": [
+          "Session Authentication",
+          "OAuth 2.0",
+          "JWT",
+          "API Keys",
+          "Permissions"
+        ]
       },
       {
         "name": "Application Security",
-        "items": ["Password Hashing", "Encryption", "Secrets Management", "Security Headers", "Refresh Tokens", "Rate Limiting","CORS", "CSRF", "XSS", "SSRF","Injection Attacks", "Clickjacking"]
+        "items": [
+          "Password Hashing",
+          "Encryption",
+          "Secrets Management",
+          "Security Headers",
+          "Refresh Tokens",
+          "Rate Limiting",
+          "CORS",
+          "CSRF",
+          "XSS",
+          "SSRF",
+          "Injection Attacks",
+          "Clickjacking"
+        ]
       },
       {
         "name": "Architecture",
-        "items": ["Monolith", "Modular Monolith", "Microservices"]
+        "items": [
+          "Monolith",
+          "Modular Monolith",
+          "Microservices"
+        ]
       },
       {
         "name": "Scalability & Performance",
-        "items": ["Vertical Scaling", "Stateless Services","Compression", "Lazy Loading"]
+        "items": [
+          "Horizontal Scaling",
+          "Caching (Redis)",
+          "Stateless Services",
+          "Compression",
+          "Lazy Loading"
+        ]
+      },
+      {
+        "name": "Traffic Management",
+        "items": [
+          "CDN"
+        ]
       },
       {
         "name": "Deployment & Infrastructure",
-        "items": ["GitHub Pages", "Deployment Automation", "Custom Domains", "DNS Configuration", "SSL/TLS Certificates", "Email Integration"]
+        "items": [
+          "CI/CD",
+          "GitHub Pages",
+          "Deployment Automation",
+          "Monitoring",
+          "Logging",
+          "Custom Domains",
+          "DNS Configuration",
+          "SSL/TLS Certificates",
+          "Email Integration"
+        ]
       }
     ]
   },
@@ -47,35 +130,56 @@
     "categories": [
       {
         "name": "Languages & Technologies",
-        "items": ["TypeScript","NestJS","Next.js"]
+        "items": [
+          "TypeScript",
+          "NestJS",
+          "Next.js"
+        ]
       },
       {
         "name": "Application Development",
-        "items": ["File Uploads"]
+        "items": []
       },
       {
         "name": "API Development",
-        "items": ["API Versioning"]
+        "items": [
+          "API Versioning"
+        ]
       },
       {
         "name": "Authentication & Authorization",
-        "items": ["OAuth2", "OpenID Connect"]
+        "items": [
+          "OAuth2",
+          "OpenID Connect"
+        ]
       },
       {
         "name": "Architecture",
-        "items": ["Clean Architecture"]
+        "items": []
       },
       {
         "name": "Scalability & Performance",
-        "items": ["Horizontal Scaling","Caching (Redis)", "Cache Invalidation", "Connection Pooling"]
+        "items": [
+          "Cache Invalidation",
+          "Connection Pooling"
+        ]
       },
       {
         "name": "Traffic Management",
-        "items": ["Load Balancer", "Reverse Proxy", "Forward Proxy", "CDN"]
+        "items": [
+          "Load Balancer",
+          "Reverse Proxy",
+          "Forward Proxy",
+          "CDN"
+        ]
       },
       {
-        "name": "DevOps",
-        "items": ["CI/CD", "Monitoring", "Logging","Docker", "Docker Compose", "Containerization"]
+        "name": "Deployment & Infrastructure",
+        "items": [
+          "Docker",
+          "Docker Compose",
+          "Containerization"
+        ]
       }
     ]
   },
@@ -85,27 +189,48 @@
     "categories": [
       {
         "name": "Languages & Technologies",
-        "items": ["Go","PHP","Java"]
+        "items": [
+          "Go",
+          "PHP",
+          "Java"
+        ]
       },
       {
         "name": "API Development",
-        "items": ["GraphQL", "gRPC"]
+        "items": [
+          "GraphQL",
+          "gRPC"
+        ]
       },
       {
         "name": "Databases",
-        "items": ["PostgreSQL", "MySQL"]
+        "items": [
+          "PostgreSQL",
+          "MySQL"
+        ]
       },
       {
         "name": "Authentication & Authorization",
-        "items": ["ABAC"]
+        "items": [
+          "ABAC"
+        ]
       },
       {
         "name": "Architecture",
-        "items": ["Event-Driven Architecture","Layered Architecture", "Hexagonal Architecture", "Onion Architecture"]
+        "items": [
+          "Event-Driven Architecture",
+          "Layered Architecture",
+          "Hexagonal Architecture",
+          "Onion Architecture"
+        ]
       },
       {
         "name": "DevOps",
-        "items": ["Nginx", "Cloud Providers", "Kubernetes"]
+        "items": [
+          "Nginx",
+          "Cloud Providers",
+          "Kubernetes"
+        ]
       }
     ]
   }
