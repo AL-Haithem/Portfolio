@@ -1,0 +1,6 @@
+.se-admin-panel {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(20, 18, 16, 0.97), rgba(20, 18, 16, 0.97)),
+    repeating-linear-gradient(90deg, transparent 0 79px, rgba(255, 255, 255, 0.025) 79px 80px);
+}

@@ -35,10 +35,10 @@ function AppShell() {
             <Journey />
             <Contact />
           </main>
-        }/>
+        } />
 
         <Route path="/se" element={<SeAdmin />} />
-        <Route path="*" element={<NotFound />} />  
+        <Route path="*" element={<NotFound />} />
 
       </Routes>
 

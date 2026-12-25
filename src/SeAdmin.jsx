@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { API_BASE } from './api.js'
 import AdminLogin from './CompJSX/AdminLogin.jsx'
+import './CompCss/SeAdmin.css'
 
 export default function SeAdmin() {
   const [checking, setChecking] = useState(true)

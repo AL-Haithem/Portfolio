@@ -1,6 +1,6 @@
 import { useState, useCallback, useEffect } from 'react'
 import { useNavigate } from 'react-router'
-import '../CompCss/AdminLogin.css'
+import '../CompCss/SeAdminLogin.css'
 import { API_BASE } from '../api.js'
 import { csrfStore } from '../csrfStore.js'
 
@@ -8,27 +8,27 @@ const LOGIN_URL = `${API_BASE}/api/vv/adm/login`
 
 // ─── Validation helpers (mirrors Joi schema from backend AuthValidator.js) ───
 function validateEmail(val) {
-  if (!val.trim())                               return 'Email cannot be empty'
+  if (!val.trim()) return 'Email cannot be empty'
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) return 'Please enter a valid email address'
   return ''
 }
 
 function validatePassword(val) {
-  if (!val.trim())       return 'Password cannot be empty'
-  if (val.length < 6)   return 'Password must be at least 6 characters'
-  if (val.length > 16)  return 'Password cannot exceed 16 characters'
+  if (!val.trim()) return 'Password cannot be empty'
+  if (val.length < 6) return 'Password must be at least 6 characters'
+  if (val.length > 16) return 'Password cannot exceed 16 characters'
   return ''
 }
 
 // ─── Component ────────────────────────────────────────────────────────────────
 export default function AdminLogin({ redirectTo = '/admin/dashboard' }) {
   const navigate = useNavigate()
-  const [form, setForm]       = useState({ email: '', password: '' })
-  const [errors, setErrors]   = useState({ email: '', password: '' })
-  const [globalErr, setGlobalErr]   = useState('')
+  const [form, setForm] = useState({ email: '', password: '' })
+  const [errors, setErrors] = useState({ email: '', password: '' })
+  const [globalErr, setGlobalErr] = useState('')
   const [successMsg, setSuccessMsg] = useState('')
-  const [loading, setLoading]       = useState(false)
-  const [showPw, setShowPw]         = useState(false)
+  const [loading, setLoading] = useState(false)
+  const [showPw, setShowPw] = useState(false)
 
   // ── On mount: check if already logged in ────────────────────────────────
   useEffect(() => {
@@ -44,7 +44,7 @@ export default function AdminLogin({ redirectTo = '/admin/dashboard' }) {
           navigate(redirectTo, { replace: true })
         }
       })
-      .catch(() => {})
+      .catch(() => { })
   }, [navigate, redirectTo])
 
   // ── Field change ──────────────────────────────────────────────────────────
@@ -59,7 +59,7 @@ export default function AdminLogin({ redirectTo = '/admin/dashboard' }) {
 
   // ── Client-side validation ────────────────────────────────────────────────
   const validate = useCallback(() => {
-    const emailErr    = validateEmail(form.email)
+    const emailErr = validateEmail(form.email)
     const passwordErr = validatePassword(form.password)
     setErrors({ email: emailErr, password: passwordErr })
     return !emailErr && !passwordErr
@@ -76,11 +76,11 @@ export default function AdminLogin({ redirectTo = '/admin/dashboard' }) {
     setLoading(true)
     try {
       const res = await fetch(LOGIN_URL, {
-        method:      'POST',
-        headers:     { 'Content-Type': 'application/json' },
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
         credentials: 'include',          // send & receive cookies (JWT)
-        body:        JSON.stringify({
-          email:    form.email.trim().toLowerCase(),
+        body: JSON.stringify({
+          email: form.email.trim().toLowerCase(),
           password: form.password.trim(),
         }),
       })
@@ -118,7 +118,7 @@ export default function AdminLogin({ redirectTo = '/admin/dashboard' }) {
       <div className="adm-grid-overlay" aria-hidden="true" />
 
       {/* Floating particles */}
-      {[1,2,3,4,5].map(n => (
+      {[1, 2, 3, 4, 5].map(n => (
         <span key={n} className="adm-particle" aria-hidden="true" />
       ))}
 
@@ -127,9 +127,7 @@ export default function AdminLogin({ redirectTo = '/admin/dashboard' }) {
 
         {/* Header */}
         <header className="adm-card-header">
-          <div className="adm-logo-wrap" aria-hidden="true">
-            <i className="fas fa-shield-halved" />
-          </div>
+          <div className="adm-logo-wrap" aria-hidden="true">SE</div>
           <h1>لوحة التحكم</h1>
           <p className="adm-subtitle">
             <span className="adm-subtitle-dot" />
