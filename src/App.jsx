@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { BrowserRouter, Routes, Route } from "react-router";
+import { BrowserRouter, Routes, Route, useLocation } from "react-router";
 
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
@@ -12,14 +12,16 @@ import Footer from './components/Footer'
 import CursorGlow from './components/ui/CursorGlow'
 import AuthModal from './components/AuthModal'
 import NotFound from './NotFound.jsx'
+import SeAdmin from './SeAdmin.jsx'
 
-export default function App() {
+function AppShell() {
   const [authOpen, setAuthOpen] = useState(false)
+  const location = useLocation()
+  const isSeAdmin = location.pathname === '/se'
 
-return (
-  <BrowserRouter>
-
-    <CursorGlow />
+  return (
+    <>
+      {!isSeAdmin && <CursorGlow />}
 
       <Routes>
 
@@ -35,12 +37,25 @@ return (
           </main>
         }/>
 
+        <Route path="/se" element={<SeAdmin />} />
         <Route path="*" element={<NotFound />} />  
 
       </Routes>
 
-      <Footer />
-      <AuthModal open={authOpen} onClose={() => setAuthOpen(false)} />
+      {!isSeAdmin && (
+        <>
+          <Footer />
+          <AuthModal open={authOpen} onClose={() => setAuthOpen(false)} />
+        </>
+      )}
+    </>
+  )
+}
 
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AppShell />
     </BrowserRouter>
-)}
+  )
+}

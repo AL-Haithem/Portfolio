@@ -21,7 +21,7 @@ function validatePassword(val) {
 }
 
 // ─── Component ────────────────────────────────────────────────────────────────
-export default function AdminLogin() {
+export default function AdminLogin({ redirectTo = '/admin/dashboard' }) {
   const navigate = useNavigate()
   const [form, setForm]       = useState({ email: '', password: '' })
   const [errors, setErrors]   = useState({ email: '', password: '' })
@@ -41,11 +41,11 @@ export default function AdminLogin() {
       .then(res => res.json().then(data => ({ status: res.status, data })))
       .then(({ status, data }) => {
         if (status === 401 && data?.message === 'ALREADY_LOGGED_IN') {
-          navigate('/admin/dashboard', { replace: true })
+          navigate(redirectTo, { replace: true })
         }
       })
       .catch(() => {})
-  }, [navigate])
+  }, [navigate, redirectTo])
 
   // ── Field change ──────────────────────────────────────────────────────────
   const handleChange = useCallback((e) => {
@@ -94,7 +94,7 @@ export default function AdminLogin() {
         }
         setSuccessMsg('Login successful — redirecting...')
         // Short delay so the user sees the success message
-        setTimeout(() => navigate('/admin/dashboard', { replace: true }), 600)
+        setTimeout(() => navigate(redirectTo, { replace: true }), 600)
       } else if (res.status === 429) {
         setGlobalErr('Too many attempts. Please wait a moment and try again.')
       } else if (res.status === 401 || res.status === 403) {
@@ -107,7 +107,7 @@ export default function AdminLogin() {
     } finally {
       setLoading(false)
     }
-  }, [form, validate])
+  }, [form, validate, navigate, redirectTo])
 
   // ─── Render ───────────────────────────────────────────────────────────────
   return (
